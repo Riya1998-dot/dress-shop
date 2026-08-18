@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elegance - Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                ELEGANCE
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="cart">
+                🛒 <span id="cart-count">0</span>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">
+                NEW COLLECTION 2026
+            </p>
+
+            <h1>
+                Style That<br>
+                Speaks For You
+            </h1>
+
+            <p>
+                Discover elegant, modern and comfortable fashion
+                designed for every occasion.
+            </p>
+
+            <a href="#collections" class="btn">
+                Shop Collection
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+
+            <div class="category">
+                <div class="category-image women"></div>
+                <h3>Women</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-image men"></div>
+                <h3>Men</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-image kids"></div>
+                <h3>Kids</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section id="collections" class="products-section">
+
+        <p class="small-title">OUR COLLECTION</p>
+
+        <h2>Trending Styles</h2>
+
+        <div class="products">
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <div class="product-image dress1">
+                    <span class="badge">NEW</span>
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Floral Summer Dress</h3>
+
+                    <p class="category-name">
+                        Women • Dresses
+                    </p>
+
+                    <div class="price">
+                        ₹1,499
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <div class="product-image dress2">
+                    <span class="badge">SALE</span>
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Elegant Party Dress</h3>
+
+                    <p class="category-name">
+                        Women • Party Wear
+                    </p>
+
+                    <div class="price">
+                        ₹1,999
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <div class="product-image dress3"></div>
+
+                <div class="product-info">
+
+                    <h3>Classic Casual Shirt</h3>
+
+                    <p class="category-name">
+                        Men • Casual
+                    </p>
+
+                    <div class="price">
+                        ₹999
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <div class="product-image dress4"></div>
+
+                <div class="product-info">
+
+                    <h3>Premium Kurti</h3>
+
+                    <p class="category-name">
+                        Women • Ethnic Wear
+                    </p>
+
+                    <div class="price">
+                        ₹1,299
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card">
+
+                <div class="product-image dress5"></div>
+
+                <div class="product-info">
+
+                    <h3>Denim Jacket</h3>
+
+                    <p class="category-name">
+                        Men • Jackets
+                    </p>
+
+                    <div class="price">
+                        ₹1,799
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card">
+
+                <div class="product-image dress6"></div>
+
+                <div class="product-info">
+
+                    <h3>Kids Party Wear</h3>
+
+                    <p class="category-name">
+                        Kids • Party Wear
+                    </p>
+
+                    <div class="price">
+                        ₹899
+                    </div>
+
+                    <button onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Offer -->
+    <section class="offer">
+
+        <div>
+
+            <p>LIMITED TIME OFFER</p>
+
+            <h2>
+                Get 20% OFF
+                Your First Order
+            </h2>
+
+            <p>
+                Use code:
+                <strong>WELCOME20</strong>
+            </p>
+
+            <button class="offer-button">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section id="about" class="about">
+
+        <div>
+
+            <p class="small-title">
+                ABOUT ELEGANCE
+            </p>
+
+            <h2>
+                Fashion Made<br>
+                For You
+            </h2>
+
+            <p>
+                We believe fashion should be stylish, comfortable
+                and accessible. Our collections are carefully
+                selected to bring you the latest trends with
+                timeless elegance.
+            </p>
+
+        </div>
+
+        <div class="about-box">
+            <h3>500+</h3>
+            <p>Happy Customers</p>
+
+            <h3>100+</h3>
+            <p>Fashion Styles</p>
+
+            <h3>4.9 ★</h3>
+            <p>Customer Rating</p>
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+
+        <p class="small-title">GET IN TOUCH</p>
+
+        <h2>Visit Our Store</h2>
+
+        <p>
+            📍 123 Fashion Street, Chennai, Tamil Nadu
+        </p>
+
+        <p>
+            📞 +91 98765 43210
+        </p>
+
+        <p>
+            ✉️ hello@elegance.com
+        </p>
+
+        <button onclick="contactShop()">
+            Contact Us
+        </button>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            ELEGANCE
+        </div>
+
+        <p>
+            © 2026 Elegance Fashion Store.
+            All Rights Reserved.
+        </p>
+
+        <div class="social">
+            Instagram &nbsp; | &nbsp;
+            Facebook &nbsp; | &nbsp;
+            WhatsApp
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

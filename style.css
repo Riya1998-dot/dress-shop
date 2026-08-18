@@ -1,0 +1,427 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #b06b70;
+}
+
+.cart {
+    font-size: 20px;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.25),
+            rgba(0,0,0,0.25)
+        ),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b")
+        center/cover;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    padding: 40px;
+    color: white;
+}
+
+.small-title {
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 500px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    background: white;
+    color: #222;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* CATEGORIES */
+
+.categories {
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.categories h2,
+.products-section h2,
+.contact h2 {
+    font-size: 38px;
+    margin-bottom: 45px;
+}
+
+.category-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.category-image {
+    height: 380px;
+    background-size: cover;
+    background-position: center;
+}
+
+.women {
+    background-image:
+        url("https://images.unsplash.com/photo-1496747611176-843222e1e57c");
+}
+
+.men {
+    background-image:
+        url("https://images.unsplash.com/photo-1617127365659-c47fa864d8bc");
+}
+
+.kids {
+    background-image:
+        url("https://images.unsplash.com/photo-1503919545889-aef636e10ad4");
+}
+
+.category h3 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+
+/* PRODUCTS */
+
+.products-section {
+    background: #f8f7f5;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.products {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+.product-card {
+    background: white;
+    text-align: left;
+}
+
+.product-image {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.dress1 {
+    background-image:
+        url("https://images.unsplash.com/photo-1496747611176-843222e1e57c");
+}
+
+.dress2 {
+    background-image:
+        url("https://images.unsplash.com/photo-1539008835657-9e8e9680c956");
+}
+
+.dress3 {
+    background-image:
+        url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab");
+}
+
+.dress4 {
+    background-image:
+        url("https://images.unsplash.com/photo-1583391733956-6c78276477e2");
+}
+
+.dress5 {
+    background-image:
+        url("https://images.unsplash.com/photo-1551028719-00167b16eac5");
+}
+
+.dress6 {
+    background-image:
+        url("https://images.unsplash.com/photo-1519238263530-99bdd11df2ea");
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #222;
+    color: white;
+    padding: 7px 12px;
+    font-size: 11px;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.category-name {
+    color: #777;
+    font-size: 13px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.product-info button,
+.contact button,
+.offer-button {
+    border: none;
+    background: #222;
+    color: white;
+    padding: 13px 25px;
+    cursor: pointer;
+}
+
+.product-info button:hover,
+.contact button:hover {
+    background: #b06b70;
+}
+
+
+/* OFFER */
+
+.offer {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.4),
+            rgba(0,0,0,.4)
+        ),
+        url("https://images.unsplash.com/photo-1445205170230-053b83016050")
+        center/cover;
+
+    color: white;
+}
+
+.offer h2 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.offer-button {
+    margin-top: 20px;
+    background: white;
+    color: #222;
+}
+
+
+/* ABOUT */
+
+.about {
+    max-width: 1000px;
+    margin: auto;
+    padding: 100px 30px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #666;
+}
+
+.about-box {
+    background: #f5f1ed;
+    padding: 45px;
+}
+
+.about-box h3 {
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+.about-box p {
+    margin-bottom: 15px;
+}
+
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 90px 20px;
+    background: #f8f7f5;
+}
+
+.contact p {
+    margin: 12px;
+    color: #666;
+}
+
+.contact button {
+    margin-top: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer-logo {
+    font-size: 25px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.social {
+    color: #ccc;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .category-container,
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 450px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about h2 {
+        font-size: 38px;
+    }
+
+    .offer h2 {
+        font-size: 35px;
+    }
+}
